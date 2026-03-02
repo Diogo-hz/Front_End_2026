@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Material de Estudo: Casos de Uso na UML</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; padding: 20px; max-width: 800px; margin: auto; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th, td { border: 1px solid #ccc; padding: 10px; text-align: left; }
+        th { background-color: #f4f4f4; }
+        img { max-width: 100%; height: auto; border: 1px solid #ddd; }
+        .form-section { background: #f9f9f9; padding: 20px; border-radius: 8px; }
+    </style>
+</head>
+<body>
+
+    <h1>Diagrama de atividades (UML)</h1>
+    
+    <p>O <strong>Diagrama de atividades</strong> é um dos diagramas comrtamentais da Unified Modeling Language (UML). representa o fluxo de execução de processos, mostrando passo a passo como as atividades são realizadas dentro de um sistema.</p>
+
+    <h2>Representação Gráfica</h2>
+    <img src="https://lh6.googleusercontent.com/p1hstzo2yVWcUbq220sqfXLsi0imOZnlWiQ3WxtVykzwT_EKiMCdO_LsUDZSZHRuIBAFzXy-rAje7SquCtqB9NDNsnYBf7rOKLabcnkP6dYQINFKI0KU9ZOVz8qGYHtc7RBya6Lln9vDvjyn7A"Ilustração de Diagrama de Caso de Uso">
+
+	    <h2>Raias (Swimlanes)</h2>
+    <ul>
+        <li><strong>Student (Aluno)</strong></li>
+        <li><strong>System (Sistema)</strong></li>
+        <li><strong>Registration Division (Divisão de Registro)</strong></li>
+    </ul>
+    <h2>Relações Entre atividades</h2>
+<table>
+    <tr>
+        <th>Origem (De)</th>
+        <th>Destino (Para)</th>
+        <th>Tipo de Relação</th>
+        <th>Descrição do Fluxo</th>
+    </tr>
+    <tr>
+        <td>Nó Inicial</td>
+        <td>Fill in the identity form and proof of payment</td>
+        <td>Fluxo Sequencial</td>
+        <td>Início do processo realizado pelo aluno.</td>
+    </tr>
+    <tr>
+        <td>Fill in the identity form and proof of payment</td>
+        <td>Click Submit</td>
+        <td>Fluxo Sequencial</td>
+        <td>Após preencher os dados, o aluno envia as informações ao sistema.</td>
+    </tr>
+    <tr>
+        <td>Click Submit</td>
+        <td>Save Registration Data</td>
+        <td>Fluxo entre Raias</td>
+        <td>O sistema recebe e armazena os dados enviados pelo aluno.</td>
+    </tr>
+    <tr>
+        <td>Save Registration Data</td>
+        <td>Display Registrant Data</td>
+        <td>Fluxo Sequencial</td>
+        <td>O sistema apresenta os dados cadastrados para continuidade do processo.</td>
+    </tr>
+    <tr>
+        <td>Display Registrant Data</td>
+        <td>Confirm Registration</td>
+        <td>Fluxo entre Raias</td>
+        <td>As informações são encaminhadas para a divisão responsável confirmar.</td>
+    </tr>
+    <tr>
+        <td>Confirm Registration</td>
+        <td>Click OK</td>
+        <td>Fluxo Sequencial</td>
+        <td>A divisão conclui a confirmação do registro.</td>
+    </tr>
+    <tr>
+        <td>Click OK</td>
+        <td>Send a Successful Notification</td>
+        <td>Fluxo entre Raias</td>
+        <td>Após a confirmação, o sistema envia a notificação de sucesso.</td>
+    </tr>
+    <tr>
+        <td>Send a Successful Notification</td>
+        <td>Receive Successful Notifications</td>
+        <td>Fluxo entre Raias</td>
+        <td>O aluno recebe a notificação confirmando o registro.</td>
+    </tr>
+    <tr>
+        <td>Receive Successful Notifications</td>
+        <td>Nó Final</td>
+        <td>Fluxo Sequencial</td>
+        <td>Encerramento do processo de registro.</td>
+    </tr>
+</table>
+
+    <p>Caso queira saber sobre outros diagramas<a href="https://www.lucidchart.com/pages/pt/o-que-e-uml" target="_blank">(Clique aqui)</a>.</p>
+
+    <hr>
+
+    <div class="form-section">
+        <h2>Teste</h2>
+        <form action="#">
+            <label for="nome">Nome completo:</label><br>
+            <input type="text" id="nome" name="nome" required><br><br>
+
+            <p>No Diagrama de Atividades, qual é a função das setas (fluxos de controle)</p>
+            <input type="radio" id="op1" name="pergunta" value="codigo">
+            <label for="op1">Indicar apenas elementos decorativos sem relação com o processo.</label><br>
+            <input type="radio" id="op2" name="pergunta" value="entidade">
+            <label for="op2">Mostrar a sequência e a direção das etapas dentro do processo.</label><br><br>
+
+            <button type="submit">Enviar Respostas</button>
+        </form>
+    </div>
+
+</body>
+</html>
